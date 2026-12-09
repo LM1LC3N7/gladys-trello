@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Trademark notice for Trello (no logo: the Atlassian logo guidelines cannot be read)
@@ -52,6 +54,7 @@ the notes of the version's GitHub Release.
 - `stop()` returns within 3 s: the request in flight is aborted, the last save
   bounded.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-trello/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-trello/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-trello/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-trello/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-trello/releases/tag/v0.1.1
