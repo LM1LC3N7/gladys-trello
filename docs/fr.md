@@ -189,3 +189,5 @@ lecture) ; /data ne contient que l’heure de la dernière lecture, une pause
 éventuelle, les identifiants des cartes dont l’échéance a été annoncée, et, après
 un refus, 8 bits d’empreinte salée. Rien de Trello n’est livré dans ce dépôt ni dans
 l’image Docker.
+
+Trello et son logo sont des marques d’Atlassian. Cette intégration est non officielle, sans lien avec Atlassian ni approuvée par Atlassian.

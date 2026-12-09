@@ -174,3 +174,5 @@ The cards do not leave Gladys: they are kept in memory (the last reading); /data
 holds only the time of the last reading, a pause if any, the ids of the cards
 whose due date was announced, and, after a refusal, 8 bits of a salted hash.
 Nothing from Trello ships in this repository nor in the Docker image.
+
+Trello and its logo are trademarks of Atlassian. This integration is unofficial and is not affiliated with, endorsed or sponsored by Atlassian.

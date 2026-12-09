@@ -79,3 +79,4 @@
 - `.github/workflows/ci.yml`: `timeout-minutes: 30` on the jobs (a hung test
   never holds a runner for 6 h).
 - [ ] r3 cosmétique : déplacer le commentaire « An answer to credentials replaced meanwhile » de replaced() vers outdated() (src/app.js).
+- Official logo (rule of Louis 2026-12-05): none (illisible). https://www.atlassian.com/legal/trademark allows fair use of the marks but the logo rules are in https://atlassian.design/guidelines/brand/logos, a page that serves no readable text (single-page app, 58 bytes), so no logo. Owner read on the trademark page: Atlassian.

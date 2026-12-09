@@ -20,3 +20,5 @@ image (the test fixtures are made up).
 ## Runtime dependency
 
 - `@gladysassistant/integration-sdk` (Apache-2.0), the Gladys SDK.
+
+Trello and its logo are trademarks of Atlassian. This integration is unofficial and is not affiliated with, endorsed or sponsored by Atlassian.

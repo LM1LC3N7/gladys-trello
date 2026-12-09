@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Trello (no logo: the Atlassian logo guidelines cannot be read)
+
 ## [0.1.2] - 2026-12-04
 
 ### Security
