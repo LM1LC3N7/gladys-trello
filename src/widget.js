@@ -10,6 +10,7 @@ import { WIDGET_ITEMS } from './constants.js';
 const SUBTITLE_MAX = 60;
 import { T } from './i18n.js';
 import { cutText, isOverdue, isSoon } from './trello.js';
+import { dateFormatter } from './dateFormatter.js';
 
 const pick = (text, language) => (language === 'fr' ? text.fr : text.en);
 
@@ -18,7 +19,7 @@ const LOCALES = { fr: 'fr-FR', en: 'en-GB', iso: 'sv-SE' };
 /** "15/11/2026 18:00" (fr), "15/11/2026, 18:00" (en), "2026-11-15 18:00" (iso) in the zone. */
 export function formatDue(ms, timeZone, language) {
   if (ms === null || ms === undefined) return '';
-  return new Intl.DateTimeFormat(LOCALES[language] ?? LOCALES.en, {
+  return dateFormatter(LOCALES[language] ?? LOCALES.en, {
     timeZone,
     day: '2-digit',
     month: '2-digit',
@@ -30,15 +31,14 @@ export function formatDue(ms, timeZone, language) {
 
 /** A short due for a badge (≤ 16 characters): "18:00" today, else "15/11 18:00". */
 function shortDue(ms, now, timeZone, language) {
-  const day = (t) =>
-    new Intl.DateTimeFormat('en-CA', { timeZone, dateStyle: 'short' }).format(new Date(t));
-  const time = new Intl.DateTimeFormat(language === 'fr' ? 'fr-FR' : 'en-GB', {
+  const day = (t) => dateFormatter('en-CA', { timeZone, dateStyle: 'short' }).format(new Date(t));
+  const time = dateFormatter(language === 'fr' ? 'fr-FR' : 'en-GB', {
     timeZone,
     hour: '2-digit',
     minute: '2-digit',
   }).format(new Date(ms));
   if (day(ms) === day(now)) return time;
-  const date = new Intl.DateTimeFormat(language === 'fr' ? 'fr-FR' : 'en-GB', {
+  const date = dateFormatter(language === 'fr' ? 'fr-FR' : 'en-GB', {
     timeZone,
     day: '2-digit',
     month: '2-digit',
